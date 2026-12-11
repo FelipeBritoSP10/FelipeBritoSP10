@@ -17,7 +17,7 @@ Atuo como **`Professor de Tecnologia e Desenvolvedor Full Stack`** na [**TryCatc
 
 ### 📚 Ensino & Desenvolvimento
 
-- 👨‍🏫 **`Professor`** na [**TryCatch For Match**](https://github.com/TryCatch-ForMatch/trycatch) e **`professor`** independente pela [**Programação Descomplicada**](https://programacaodescomplicada.vercel.app/).
+- 👨‍🏫 **`Professor`** na [**TryCatch For Match**](https://github.com/TryCatch-ForMatch/trycatch) e **`instrutor`** independente pela [**Programação Descomplicada**](https://programacaodescomplicada.vercel.app/).
 - 🚀 **`Formação de Desenvolvedores`** em **`Front-end`**, **`Back-end`**, **`Mobile`** e **`Full Stack`**.
 - 🔥 **`Tecnologias que ensino:`** **`HTML5`**, **`CSS3`**, **`JavaScript`**, **`TypeScript`**, **`React`**, **`Next.js`**, **`Node.js`** e **`PostgreSQL`**.
 - 🛠️ **`Aulas práticas`**, projetos reais, **`Git`**, **`GitHub`** e boas práticas de programação.
