@@ -8,7 +8,19 @@
 
 ---
 
-**`Desenvolvedor Full Stack`**, **`Engenheiro de Software`**, **`Professor de Tecnologia da Informação`**, **`Técnico em Informática`** e **`Full Stack Instructor`** focado na criação de ecossistemas Web & Mobile de alta performance, modelagem de **Bancos de Dados** e experiências intuitivas (**UI/UX**). Especialista em **Arquitetura de Sistemas, Clean Code e SOLID**, unindo desenvolvimento ponta a ponta, governança de código e formação técnica de desenvolvedores.
+**`Desenvolvedor Full Stack`**, **`Engenheiro de Software`**, **`Professor de Tecnologia da Informação`**, **`Técnico em Informática`** e **`Full Stack Instructor`** focado na criação de ecossistemas Web & Mobile de alta performance, modelagem de **Bancos de Dados** e experiências intuitivas (**UI/UX**). Especialista em **Arquitetura de Sistemas, Clean Code e SOLID**, unindo desenvolvimento ponta a ponta, governança de código e formação técnica de desenvolvedores. 
+
+Atuo como **`Professor de Tecnologia e Desenvolvedor Full Stack`** na [**TryCatch For Match**](https://github.com/TryCatch-ForMatch/trycatch), ministrando aulas práticas de **`Front-end`**, **`Back-end`**, **`Mobile`**, além de atuar no desenvolvimento completo da plataforma, desde a implementação de funcionalidades até a arquitetura e evolução técnica.
+
+---
+
+
+### 📚 Ensino & Desenvolvimento
+
+- 👨‍🏫 **`Professor`** na [**TryCatch For Match**](https://github.com/TryCatch-ForMatch/trycatch) e **`professor`** independente pela [**Programação Descomplicada**](https://programacaodescomplicada.vercel.app/).
+- 🚀 **`Formação de Desenvolvedores`** em **`Front-end`**, **`Back-end`**, **`Mobile`** e **`Full Stack`**.
+- 🔥 **`Tecnologias que ensino:`** **`HTML5`**, **`CSS3`**, **`JavaScript`**, **`TypeScript`**, **`React`**, **`Next.js`**, **`Node.js`** e **`PostgreSQL`**.
+- 🛠️ **`Aulas práticas`**, projetos reais, **`Git`**, **`GitHub`** e boas práticas de programação.
 
 ---
 
